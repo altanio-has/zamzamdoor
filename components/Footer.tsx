@@ -9,6 +9,7 @@ const services = [
   { label: "24/7 Emergency", href: "/#services" },
   { label: "Free Site Visit", href: "/#services" },
   { label: "Water Tank", href: "https://khazzan.ae/", external: true },
+  { label: "GRP Tank", href: "https://khazaan.ae/products/grp-fiberglass-water-tank", external: true },
 ];
 
 export default function Footer() {
