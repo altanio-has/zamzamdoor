@@ -92,7 +92,11 @@ export default function Footer() {
             © {new Date().getFullYear()} Zam Zam Automatic Door Repairs. All rights reserved.
           </div>
           <div style={{ color: "#4A6A8A", fontSize: 13 }}>
-            zamzamdoor.com
+            Copyright © 2026 Digital Worms |{" "}
+            <a href="https://digitalworms.net/seo-expert-dubai" target="_blank" rel="noopener"
+              style={{ color: "#7A9CBD", textDecoration: "underline" }}>
+              SEO Expert Dubai
+            </a>
           </div>
         </div>
       </div>
